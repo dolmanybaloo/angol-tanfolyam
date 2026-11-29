@@ -1,7 +1,7 @@
 /* Offline működés: az első megnyitás után a program internet nélkül is betölt.
    Stratégia: azonnal a tárolt változatot adja, a háttérben pedig frissít, ha van internet
    (így a tananyag frissítései a következő megnyitáskor megjelennek). */
-const CACHE = 'angol-v2';
+const CACHE = 'angol-v3';
 const FILES = [
   './', './index.html', './style.css', './app.js', './manifest.webmanifest',
   './tananyag/leckek-1.js', './tananyag/leckek-2.js', './tananyag/leckek-3.js', './tananyag/modszer.js',

@@ -2,10 +2,10 @@
 <html lang="hu">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Angol nulláról – tanfolyam</title>
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="theme-color" content="#1f5f8b">
+<meta name="theme-color" content="#ffffff">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Angol">
@@ -16,19 +16,18 @@
 </head>
 <body>
 <header class="top">
-  <nav class="nav">
-    <button data-act="go" data-arg="home" data-nav="home">🏠<span>Kezdőlap</span></button>
-    <button data-act="go" data-arg="review" data-nav="review">🔁<span>Ismétlés</span><b id="duebadge" class="badge" hidden></b></button>
-    <button data-act="go" data-arg="dict" data-nav="dict">📖<span>Szótáram</span></button>
-    <button data-act="go" data-arg="sync" data-nav="sync">🔄<span>Szinkron</span></button>
-    <button data-act="go" data-arg="method" data-nav="method">❓<span>A módszer</span></button>
-    <button data-act="go" data-arg="settings" data-nav="settings">⚙️<span>Beállítások</span></button>
-  </nav>
+  <div class="bar">
+    <button class="brand" data-act="go" data-arg="home" aria-label="Kezdőlap"><span class="logo">EN</span><span><b>Angol</b><small>nulláról</small></span></button>
+    <nav class="nav" id="nav"></nav>
+  </div>
 </header>
 <div id="voicewarn" class="banner warn" hidden></div>
 <main id="app"><p>Betöltés…</p></main>
+<button id="askfab" class="fab" data-act="askopen" hidden></button>
+<div id="askbg" class="sheet-bg" data-act="askclose" hidden></div>
+<div id="askpanel" class="sheet" role="dialog" aria-label="Kérdezz az AI-tól" hidden></div>
 <div id="toast" class="toast" hidden></div>
-<input type="file" id="importfile" accept=".json,application/json" hidden>
+<input type="file" id="importfile" accept=".json,application/json,text/plain" hidden>
 <noscript><p style="padding:2em;font-size:1.3em">A program futtatásához engedélyezni kell a JavaScriptet a böngészőben.</p></noscript>
 
 <script src="tananyag/leckek-1.js"></script>

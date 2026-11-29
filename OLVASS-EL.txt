@@ -39,6 +39,15 @@ HOGYAN TANULJ
 - A következő lecke a leckezáró teszt után nyílik meg (legalább 80%).
 
 
+KÉRDEZZ AZ AI-TÓL (jobb alsó „Kérdezz” gomb)
+--------------------------------------------
+Ha valami nem világos, írd be a kérdésed magyarul. A program hozzáteszi, melyik
+leckénél tartasz, és egy új lapon megnyitja a Claude-ot vagy a ChatGPT-t
+(Beállításokban választható). Ehhez ott egy ingyenes fiók kell.
+Ha a kérdés nem jelenik meg magától, illeszd be: Ctrl+V (telefonon: hosszan nyomva → Beillesztés).
+Hibás válasz után a „Nem értem – kérdezem az AI-t” gomb a feladatot is elküldi.
+
+
 SZINKRON: TELEFON ↔ SZÁMÍTÓGÉP (🔄 Szinkron menü)
 --------------------------------------------------
 Nincs szükség fiókra. A haladást egy kódként küldöd át saját magadnak.
