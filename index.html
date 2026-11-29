@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angol nulláról – tanfolyam</title>
+<meta name="theme-color" content="#1f5f8b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Angol">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon/ikon-192.png">
+<link rel="apple-touch-icon" href="ikon/ikon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <nav class="nav">
+    <button data-act="go" data-arg="home" data-nav="home">🏠<span>Kezdőlap</span></button>
+    <button data-act="go" data-arg="review" data-nav="review">🔁<span>Ismétlés</span><b id="duebadge" class="badge" hidden></b></button>
+    <button data-act="go" data-arg="dict" data-nav="dict">📖<span>Szótáram</span></button>
+    <button data-act="go" data-arg="sync" data-nav="sync">🔄<span>Szinkron</span></button>
+    <button data-act="go" data-arg="method" data-nav="method">❓<span>A módszer</span></button>
+    <button data-act="go" data-arg="settings" data-nav="settings">⚙️<span>Beállítások</span></button>
+  </nav>
+</header>
+<div id="voicewarn" class="banner warn" hidden></div>
+<main id="app"><p>Betöltés…</p></main>
+<div id="toast" class="toast" hidden></div>
+<input type="file" id="importfile" accept=".json,application/json" hidden>
+<noscript><p style="padding:2em;font-size:1.3em">A program futtatásához engedélyezni kell a JavaScriptet a böngészőben.</p></noscript>
+
+<script src="tananyag/leckek-1.js"></script>
+<script src="tananyag/leckek-2.js"></script>
+<script src="tananyag/leckek-3.js"></script>
+<script src="tananyag/modszer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

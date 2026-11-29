@@ -1,0 +1,95 @@
+ANGOL NULLÁRÓL – TANFOLYAM
+==========================
+
+KÉT MÓDON HASZNÁLHATÓ
+---------------------
+1) INTERNETES VÁLTOZAT (telefonon és gépen is) – EZT AJÁNLOM
+   Cím: https://dolmanybaloo.github.io/angol-tanfolyam/
+
+   Telefonra telepítés (saját ikon, az első megnyitás után internet nélkül is megy):
+   - Android (Chrome): nyisd meg a címet → jobb felül ⋮ menü →
+     "Alkalmazás telepítése" vagy "Hozzáadás a kezdőképernyőhöz".
+   - iPhone (Safari): nyisd meg a címet → alul a Megosztás gomb
+     (négyzet felfelé mutató nyíllal) → "Főképernyőhöz adás".
+   Számítógépen: Edge-ben a címsor jobb oldalán megjelenő "Alkalmazás telepítése"
+   ikonnal ugyanígy saját ablakot és asztali ikont kap.
+
+2) HELYI VÁLTOZAT (csak számítógépen, internet nélkül)
+   Kattints duplán az  index.html  fájlra ebben a mappában.
+   Ajánlott böngésző: Microsoft Edge vagy Google Chrome.
+
+FONTOS: a két változat KÜLÖN tárolja a haladást (és minden telefon, gép, böngésző is
+külön). Ha több helyen tanulsz, használd a 🔄 Szinkron menüt (lásd lent).
+
+
+HA NINCS HANG
+--------------
+- Nyisd meg Edge-ben vagy Chrome-ban, internetkapcsolattal.
+- Vagy telepíts angol hangot a Windowsba:
+  Gépház → Idő és nyelv → Beszéd → Hangok kezelése → Hangok hozzáadása → English (United Kingdom)
+  Utána indítsd újra a böngészőt.
+- Telefonon: ellenőrizd, hogy nincs-e lenémítva a telefon (néma üzemmód).
+
+
+HOGYAN TANULJ
+-------------
+- Minden nap 15–20 perc. Először ISMÉTLÉS, utána ÚJ ANYAG.
+- Mindent hallgass meg, és mondd ki HANGOSAN.
+- Egy leckére kb. egy hetet szánj. Nem kell sietni.
+- A következő lecke a leckezáró teszt után nyílik meg (legalább 80%).
+
+
+SZINKRON: TELEFON ↔ SZÁMÍTÓGÉP (🔄 Szinkron menü)
+--------------------------------------------------
+Nincs szükség fiókra. A haladást egy kódként küldöd át saját magadnak.
+A program a két eszköz haladását ÖSSZEFÉSÜLI, nem írja felül:
+a leckéknél a jobb eredmény, a szavaknál a frissebb ismétlés marad.
+
+Példa – telefonon tanultál, gépen folytatnád:
+1. Telefonon: 🔄 Szinkron → "Küldés" → válaszd az e-mailt vagy a Messengert,
+   és küldd el magadnak.
+2. Gépen: nyisd meg az üzenetet, és másold ki a kódot (ANGOL1… kezdetű rész).
+3. Gépen: 🔄 Szinkron → illeszd be a mezőbe → "Összefésülés". Kész!
+Visszafelé ugyanígy.
+
+Emlékeztető: ha aznap tanultál, a kezdőlapon a program felajánlja az átküldést.
+Ez a Beállításokban kikapcsolható ("Ne kérdezzen"), ha csak egy eszközön tanulsz.
+
+Biztonsági mentés: 🔄 Szinkron → "Mentés fájlba" (a Letöltések mappába kerül),
+visszatöltés: "Betöltés fájlból".
+
+FIGYELEM: ha törlöd a böngésző adatait ("cookie-k és webhelyadatok"),
+a haladás is törlődhet. Ezért érdemes néha elküldeni vagy fájlba menteni.
+
+
+A PROGRAM ÁTVITELE MÁSIK GÉPRE (helyi változat)
+-----------------------------------------------
+- Pendrive: másold rá az egész AngolTanfolyam mappát.
+- Interneten: a ZIP-fájlt (AngolTanfolyam.zip) Google Drive, OneDrive vagy WeTransfer
+  linkként küldd. E-mail-mellékletként a Gmail nem engedi át (.js fájlok vannak benne).
+- Egyszerűbb: küldd el inkább az internetes változat címét.
+
+
+FRISSÍTÉSEK
+-----------
+Az internetes változat magától frissül. Egy javítás vagy új lecke a második megnyitáskor
+jelenik meg (az elsőnél a program még a tárolt változatot mutatja, közben letölti az újat).
+
+
+A MAPPA TARTALMA
+----------------
+index.html              – ezt kell megnyitni
+app.js, style.css       – a program működése és kinézete
+sw.js, manifest.webmanifest, ikon\  – a telefonos telepítéshez és az offline működéshez
+tananyag\leckek-1.js    – 1–8. lecke
+tananyag\leckek-2.js    – 9–16. lecke   (1–16.: alapszint, A1)
+tananyag\leckek-3.js    – 17–24. lecke  (továbblépés, A2)
+tananyag\modszer.js     – "A módszer" oldal: milyen kutatásokra épül a tanfolyam
+
+
+A TANFOLYAM BŐVÍTÉSE
+--------------------
+Új lecke a tananyag mappában új fájlként adható hozzá, ugyanabban a formátumban,
+mint a leckek-1.js (a fájl elején le van írva a formátum). Az új fájlt az index.html-ben
+a többi leckefájl után kell betölteni egy <script src="tananyag/....js"></script> sorral,
+és az sw.js fájllistájába is fel kell venni (a CACHE nevét pedig eggyel növelni).
